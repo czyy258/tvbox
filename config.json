@@ -1,5 +1,5 @@
 {
-  "warningText": "21源：6 CMS + 15 专项",
+  "warningText": "21源：6 CMS + 15 专项（含漫剧小红·宝可梦AI短剧）",
   "sites": [
     {
       "key": "cms0",
@@ -137,16 +137,6 @@
     },
     {
       "key": "csp13",
-      "name": "🍉漫短┃小红🍉",
-      "type": 3,
-      "类型": "短剧",
-      "api": "csp_ManJuAiHongGuoGuard",
-      "searchable": 1,
-      "changeable": 0,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
-    },
-    {
-      "key": "csp14",
       "name": "🐯‍虎牙┃直播🐯‍",
       "type": 3,
       "api": "csp_LiveAiHuYaGuard",
@@ -155,7 +145,7 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
     },
     {
-      "key": "csp15",
+      "key": "csp14",
       "name": "🐮我的┃网盘🐮",
       "type": 3,
       "api": "csp_MyPanGuard",
@@ -168,7 +158,7 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
     },
     {
-      "key": "csp17",
+      "key": "csp15",
       "name": "🍊橘猫┃多线",
       "type": 3,
       "api": "csp_JumiTvGuard",
@@ -179,7 +169,7 @@
       "jar": "https://xiuxiu-pro-new.meitudata.com/posters/59a04682429de6802fdea4cebf0d0e76.jpg;md5;95f26899d1e3329c032aff66d595eed2"
     },
     {
-      "key": "csp18",
+      "key": "csp16",
       "name": "🌞光影┃不卡",
       "type": 3,
       "api": "csp_T4Guard",
@@ -190,33 +180,38 @@
       "jar": "https://xiuxiu-pro-new.meitudata.com/posters/59a04682429de6802fdea4cebf0d0e76.jpg;md5;95f26899d1e3329c032aff66d595eed2"
     },
     {
-      "key": "csp19",
-      "name": "🍉漫短┃小喜🍉",
-      "type": 3,
-      "类型": "短剧",
-      "api": "csp_ManJuAiXiFanGuard",
-      "searchable": 1,
-      "changeable": 0,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
-    },
-    {
-      "key": "csp20",
-      "name": "🍉短剧┃好看🍉",
-      "type": 3,
-      "类型": "短剧",
-      "api": "csp_DuanJuAiHaoKanGuard",
-      "searchable": 1,
-      "changeable": 0,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
-    },
-    {
-      "key": "cms6",
+      "key": "cms17",
       "name": "⚡魔都资源",
       "type": 1,
       "api": "https://www.mdzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
+    },
+    {
+      "key": "csp18",
+      "name": "🍉漫剧┃小龙🍉",
+      "type": 3,
+      "类型": "短剧",
+      "api": "csp_ManJuAiHuoLongGuard",
+      "searchable": 1,
+      "changeable": 0,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
+    },
+    {
+      "key": "csp19",
+      "name": "🌟立播┃不卡",
+      "type": 3,
+      "api": "csp_LibvioGuard",
+      "timeout": 10,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": {
+        "Cloud-drive": "tvfan/Cloud-drive.txt",
+        "siteUrl": "https://www.libvio.pw/"
+      },
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
     }
   ],
   "lives": [
