@@ -1,5 +1,5 @@
 {
-  "warningText": "21 源：+漫剧小红（需在影视仓配置中心填红果cookie）",
+  "warningText": "18 源：OK影视/影视仓通用",
   "spider": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba",
   "sites": [
     {
@@ -62,22 +62,6 @@
     },
     {
       "key": "k5",
-      "name": "❤️AI剧┃弹幕",
-      "type": 3,
-      "api": "csp_AiDjGuard",
-      "ext": {
-        "type": "video",
-        "name": "短剧",
-        "danMu": false
-      },
-      "indexs": 0,
-      "quickSearch": 1,
-      "searchable": 1,
-      "changeable": 0,
-      "jar": "https://xiuxiu-pro-new.meitudata.com/posters/59a04682429de6802fdea4cebf0d0e76.jpg;md5;95f26899d1e3329c032aff66d595eed2"
-    },
-    {
-      "key": "k6",
       "name": "📔厂长┃不卡",
       "type": 3,
       "api": "csp_NewCzGuard",
@@ -89,7 +73,7 @@
       "jar": "https://xiuxiu-pro-new.meitudata.com/posters/59a04682429de6802fdea4cebf0d0e76.jpg;md5;95f26899d1e3329c032aff66d595eed2"
     },
     {
-      "key": "k7",
+      "key": "k6",
       "name": "🥜花生┃不卡",
       "type": 3,
       "api": "csp_HuashuGuard",
@@ -103,7 +87,7 @@
       "jar": "https://xiuxiu-pro-new.meitudata.com/posters/59a04682429de6802fdea4cebf0d0e76.jpg;md5;95f26899d1e3329c032aff66d595eed2"
     },
     {
-      "key": "k8",
+      "key": "k7",
       "name": "🌞光影┃不卡",
       "type": 3,
       "api": "csp_T4Guard",
@@ -114,7 +98,7 @@
       "jar": "https://xiuxiu-pro-new.meitudata.com/posters/59a04682429de6802fdea4cebf0d0e76.jpg;md5;95f26899d1e3329c032aff66d595eed2"
     },
     {
-      "key": "k9",
+      "key": "k8",
       "name": "💥韩剧┃秒播💥",
       "type": 3,
       "api": "csp_WexAiHanXiaoQuanGuard",
@@ -124,7 +108,7 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
     },
     {
-      "key": "k10",
+      "key": "k9",
       "name": "💓花卷┃4K💓‍",
       "type": 3,
       "api": "csp_AiNewHuaJuanGuard",
@@ -134,7 +118,7 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
     },
     {
-      "key": "k11",
+      "key": "k10",
       "name": "💓‍玩偶┃4K💓‍",
       "type": 3,
       "api": "csp_AiNewWoggGuard",
@@ -144,7 +128,7 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
     },
     {
-      "key": "k12",
+      "key": "k11",
       "name": "💓‍观影┃4K💓‍",
       "type": 3,
       "api": "csp_AiNewGuanYingGuard",
@@ -154,7 +138,7 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
     },
     {
-      "key": "k13",
+      "key": "k12",
       "name": "💓‍七味┃4K💓‍",
       "type": 3,
       "api": "csp_AiQwMkvGuard",
@@ -164,7 +148,7 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
     },
     {
-      "key": "k14",
+      "key": "k13",
       "name": "💓盘库┃4K💓",
       "type": 3,
       "api": "csp_AiNewPianKuGuard",
@@ -174,7 +158,7 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
     },
     {
-      "key": "k15",
+      "key": "k14",
       "name": "🦊粤迷┃港剧",
       "type": 3,
       "api": "csp_MaiDuiDuiGuard",
@@ -185,57 +169,32 @@
       "jar": "https://xiuxiu-pro-new.meitudata.com/posters/59a04682429de6802fdea4cebf0d0e76.jpg;md5;95f26899d1e3329c032aff66d595eed2"
     },
     {
-      "key": "k16",
-      "name": "🐮我的┃网盘🐮",
+      "key": "k15",
+      "name": "💕磁力┃4K",
       "type": 3,
-      "api": "csp_MyPanGuard",
-      "searchable": 0,
-      "changeable": 0,
-      "indexs": 0,
-      "style": {
-        "type": "list"
-      },
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
+      "api": "csp_SixV",
+      "ext": "https://www.6vdy.org/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://xiuxiu-pro-new.meitudata.com/posters/59a04682429de6802fdea4cebf0d0e76.jpg;md5;95f26899d1e3329c032aff66d595eed2"
+    },
+    {
+      "key": "k16",
+      "name": "🍩赛文┃资源",
+      "type": 3,
+      "api": "csp_AppYsV2",
+      "ext": "http://xiutan.shiyifacai.com/zuoan/api.php/app/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://xiuxiu-pro-new.meitudata.com/posters/59a04682429de6802fdea4cebf0d0e76.jpg;md5;95f26899d1e3329c032aff66d595eed2"
     },
     {
       "key": "k17",
-      "name": "🎼KTV┃音乐🎼",
+      "name": "💓剧透┃4K💓",
       "type": 3,
-      "api": "csp_MusicAiIKtvGuard",
-      "searchable": 1,
-      "changeable": 0,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
-    },
-    {
-      "key": "k18",
-      "name": "🍉短剧┃好看🍉",
-      "type": 3,
-      "类型": "短剧",
-      "api": "csp_DuanJuAiHaoKanGuard",
-      "searchable": 1,
-      "changeable": 0,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
-    },
-    {
-      "key": "k19",
-      "name": "🧢宝可梦AI（B站）",
-      "type": 3,
-      "api": "csp_BiliGuard",
-      "ext": {
-        "json": "https://gh-proxy.com/raw.githubusercontent.com/czyy258/tvbox/main/bili_pokemon.json"
-      },
+      "api": "csp_AiNewJuTouGuard",
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 0,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
-    },
-    {
-      "key": "k20",
-      "name": "🍉漫短┃小红🍉",
-      "type": 3,
-      "类型": "短剧",
-      "api": "csp_ManJuAiHongGuoGuard",
-      "searchable": 1,
       "changeable": 0,
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
     }
