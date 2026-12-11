@@ -1,5 +1,5 @@
 {
-  "warningText": "18 源：OK影视/影视仓通用",
+  "warningText": "21 源：18 原 + IK资源 + 动漫系列 + 异界动漫",
   "spider": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba",
   "sites": [
     {
@@ -31,9 +31,9 @@
     },
     {
       "key": "k3",
-      "name": "👼宝宝┃儿歌👼",
+      "name": "👼兔兔┃儿歌👼",
       "type": 3,
-      "api": "csp_ChildrenAiBaoBaoGuard",
+      "api": "csp_ChildrenAiTuTuGuard",
       "searchable": 1,
       "changeable": 0,
       "style": {
@@ -197,6 +197,34 @@
       "quickSearch": 1,
       "changeable": 0,
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba"
+    },
+    {
+      "key": "k18",
+      "name": "⚡爱坤资源",
+      "type": 1,
+      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "k19",
+      "name": "动漫┃系列",
+      "type": 3,
+      "api": "csp_Anime1",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://jihulab.com/clear1/yingmi/-/raw/main/jar/fan.jar;md5;88c55af008dbd9344f3cf95e6f426a2a"
+    },
+    {
+      "key": "k20",
+      "name": "异界动漫",
+      "type": 3,
+      "api": "csp_Ysj",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://jihulab.com/clear1/yingmi/-/raw/main/jar/fan.jar;md5;88c55af008dbd9344f3cf95e6f426a2a"
     }
   ],
   "lives": [
