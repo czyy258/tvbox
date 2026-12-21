@@ -10,10 +10,12 @@
 ## 一、电视上填的地址（没有变）
 
 ```
-https://gh-proxy.com/raw.githubusercontent.com/czyy258/tvbox/main/config-20cat.json
+https://gh-proxy.org/raw.githubusercontent.com/czyy258/tvbox/main/config-20cat.json
 ```
 
-本机 2026-12-21 实测这条 gh-proxy 地址返回的就是新版 2,366 字节配置。
+本机 2026-12-21 实测这条 gh-proxy.org 地址返回的就是新版 2,366 字节配置（与仓库内容逐字节一致）。
+**注意**：原来的 `gh-proxy.com` 有 CDN 缓存，更新后本机再测仍返回旧版 7,826 字节（21 源），
+所以入口改用 `gh-proxy.org`；旧的 `.com` 地址等缓存过期后也会更新，但电视上建议直接换成 `.org` 这条。
 备用线路（GitHub 原始地址，国内时好时坏）：
 
 ```
