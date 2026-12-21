@@ -1,5 +1,5 @@
 {
-  "warningText": "OK影视自用 · 9 源 · 不卡秒播 · 更新 2026-12-21",
+  "warningText": "OK影视自用 · 9 源 · 少儿：兔小贝儿歌 / 儿童动画",
   "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
   "sites": [
     {
@@ -79,28 +79,31 @@
       "changeable": 0
     },
     {
-      "key": "kids_bao",
-      "name": "👼 宝宝儿歌",
+      "key": "kids_tuxiaobei",
+      "name": "🐰 兔小贝儿歌",
       "type": 3,
-      "api": "csp_ChildrenAiBaoBaoGuard",
+      "api": "https://gh-proxy.org/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
       "style": {
         "type": "rect",
-        "ratio": 2
+        "ratio": 1.597
       },
-      "searchable": 1,
-      "changeable": 0
+      "changeable": 0,
+      "ext": "https://gh-proxy.org/raw.githubusercontent.com/gaotianliuyun/gao/master/js/%E5%85%94%E5%B0%8F%E8%B4%9D.js"
     },
     {
-      "key": "kids_beiwa",
-      "name": "👼 贝贝儿歌",
-      "type": 3,
-      "api": "csp_ChildrenAiBeiWaGuard",
-      "style": {
-        "type": "rect",
-        "ratio": 2
-      },
+      "key": "kids_donghua",
+      "name": "🧸 儿童动画",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod/",
+      "categories": [
+        "动漫",
+        "动画片",
+        "中国动漫",
+        "日本动漫",
+        "欧美动漫"
+      ],
       "searchable": 1,
-      "changeable": 0
+      "quickSearch": 1
     }
   ],
   "lives": [
