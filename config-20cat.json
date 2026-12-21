@@ -1,39 +1,36 @@
 {
-  "warningText": "OK影视自用 · 7 源 · 更新 2026-12-21",
+  "warningText": "OK影视自用 · 7 源 · 直连免网盘 · 更新 2026-12-21",
   "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
   "sites": [
-    {
-      "key": "uhd_wanou",
-      "name": "💓 玩偶 4K",
-      "type": 3,
-      "api": "csp_AiNewWoggGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
-    },
-    {
-      "key": "uhd_huajuan",
-      "name": "💓 花卷 4K",
-      "type": 3,
-      "api": "csp_AiNewHuaJuanGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
-    },
-    {
-      "key": "uhd_muou",
-      "name": "💓 木偶 4K",
-      "type": 3,
-      "api": "csp_AiNewMuOuGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
-    },
     {
       "key": "cms_guangsu",
       "name": "⚡ 光速资源",
       "type": 1,
       "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cms_haohua",
+      "name": "⚡ 豪华资源",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cms_feifan",
+      "name": "⚡ 非凡资源",
+      "type": 1,
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cms_360",
+      "name": "⚡ 360资源",
+      "type": 1,
+      "api": "https://360zyzz.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1
     },
