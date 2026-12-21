@@ -10,6 +10,11 @@
 
 > 只做链接索引，不存储、不分发任何视频内容；片源与直播流都来自第三方公开接口。
 
+> **11:57 修复「少儿教育」点开无资源**：上一版用的儿童 ext 是旧格式，缺少 BiliGuard 当前要求的首个
+> 「登陆配置」(`type_id: peizhi`) 频道。已换成 qist/tvbox 12-21 正在用的少儿教育 ext
+> （`nos.netease.com/ysf/89370c8d….txt`，15 个频道 = 登陆配置 + 14 个儿童分类），并让它和 qist 一样使用 meitu JAR。
+> **打开后默认第一项「登陆配置」是设置页、不是片单**；请按遥控器选上面的分类：儿童动画、儿歌、睡前故事等。
+
 ## 一、电视上填的地址
 
 ```
@@ -40,36 +45,37 @@ https://cdn.jsdelivr.net/gh/czyy258/tvbox@main/config-20cat.json
 | 5 | 高清电影 | 🍓 糯米 · 秒播 | `movie_nuomi` | `csp_NmyswvGuard` | meitu JAR | 饭太硬 12-21「秒播」组 + 小马 12-21 也有 |
 | 6 | 特色专区 | 💥 韩剧 · 秒播 | `hanju_miaobo` | `csp_WexAiHanXiaoQuanGuard` | 根 JAR（moji） | 你要求保留；来自王二小 12-21 |
 | 7 | 动漫 | 🤡 共和动漫 | `anime_gonghe` | `csp_AnimeAiGongHeGuoGuard` | 根 JAR（moji） | 你要求保留；来自王二小 12-21 |
-| 8 | 少儿教育 | 📚 少儿教育 | `kids_edu` | `csp_BiliGuard` | 根 JAR（moji） | 你要求保留；专用儿童目录 |
+| 8 | 少儿教育 | 📚 少儿教育 | `kids_edu` | `csp_BiliGuard` | meitu JAR | 已修复：qist/tvbox 12-21 少儿 ext（含登陆配置）+ meitu |
 
 - 前面 5 个是饭太硬 / 小马里标为「不卡 / 秒播」的电影、剧集源，**不是网盘 4K 源**，不需要登录网盘。
 - 原来提示需 cookie 的「瓜子·不卡」**没有放**，避免又打不开；「立播」等带云盘配置的也没放。
 - **已删除**：光速资源、豪华资源、非凡资源、360资源（上一版 4 个采集站），以及更早的网盘型
   玩偶 4K、花卷 4K、木偶 4K。现在没有任何 `type: 1` 采集站、没有任何 `AiNew*` 网盘 4K 源。
-- **少儿教育**：14 类专用儿童目录（儿童早教、启蒙故事、英语启蒙、儿童歌曲、儿童绘画、睡前故事、儿童动画、
-  儿童音乐、安全教育、贝瓦儿歌、悟空识字、宝宝巴士、儿歌多多、学而思）；`searchable: 0 / quickSearch: 0`（只浏览，不拖慢搜索）。
+- **少儿教育**：15 个频道 = **登陆配置(peizhi，设置页) + 14 个儿童分类**（儿童早教、启蒙故事、英语启蒙、儿童歌曲、儿童绘画、
+  睡前故事、儿童动画、儿童音乐、安全教育、贝瓦儿歌、悟空识字、宝宝巴士、儿歌多多、学而思）；
+  `searchable: 0 / quickSearch: 0`（只浏览，不拖慢搜索），使用 meitu JAR。
 - `warningText`：`OK影视自用 · 8 源 · 不卡秒播 · 更新 2026-12-21`
 - `lives`：保留 2 路直播（Kimentanm、综合直播）；`parses`：`[]`；`flags`：`[]`。
 
 ## 三、两个 JAR（都已下载核对）
 
-**根 JAR（moji，给韩剧秒播 / 共和动漫 / 少儿教育）**
+**根 JAR（moji，给韩剧秒播 / 共和动漫）**
 
 ```
 http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f
 ```
 
-1,092,019 字节，MD5 `d972360452f7c9599f9d5a2f4fa6471f` 实测匹配；3 个 `csp_` 类名全部命中。
+1,092,019 字节，MD5 `d972360452f7c9599f9d5a2f4fa6471f` 实测匹配；2 个 `csp_` 类名全部命中。
 
-**站点级 JAR（meitu，给厂长 / 花生 / 光影 / 比特 / 糯米）**
+**站点级 JAR（meitu，给厂长 / 花生 / 光影 / 比特 / 糯米 / 少儿教育）**
 
 ```
 https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb
 ```
 
 1,414,239 字节，MD5 `59126ce800be5972d1d4864b024aaabb` 匹配；`NewCzGuard`、`HuashuGuard`、`T4Guard`、
-`BttwooGuard`、`NmyswvGuard` 5 个类名全部在 `classes.dex` 里找到。这是饭太硬 2026-12-21 当前正在用的主 JAR，
-旧版 meitu JAR（`95f268…`）没有再用。
+`BttwooGuard`、`NmyswvGuard`、`BiliGuard` 6 个类名全部在 `classes.dex` 里找到。这是饭太硬 / qist 2026-12-21
+当前正在用的主 JAR（`fan.txt` 同一 MD5），旧版 meitu JAR（`95f268…`）没有再用。
 
 ## 四、这次是怎么找的
 
@@ -78,6 +84,8 @@ https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jp
    有糯米、文采等。
 2. **王二小 12-21**：它当前配置里的电影 / 动漫源基本都是 `AiNew*Guard` 4K（网盘型，你登录不了网盘）或 `Wex*Guard`
    秒播系列。你点名保留的「韩剧·秒播」「共和动漫」「少儿教育」都在它里面，核对类名通过。
+   （它给的少儿 ext 是 `storage.7x24cc.com/...3C3AB7A….txt`，缺「登陆配置」导致无资源；现已弃用，
+   改用上面 qist 的 `89370c8d….txt`；`qist/tvbox` 的 `fty.json` 与 gaoops 配置都使用这个文件，且都带 `登陆配置`。）
 3. 最终留的 5 个饭太硬电影源：**厂长、花生、光影、比特、糯米**。其中厂长是你点名的「原来厂长不卡」；
    花生、光影是原配置同款；比特同时出现在饭太硬和小马 12-21 里；糯米同理。
    其余如「瓜子·不卡（上游提示需 cookie）」「立播·不卡（带 Cloud-drive 配置）」没放，避免又出现打不开。
@@ -101,9 +109,9 @@ https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jp
 ## 五、体检记录（2026-12-21）
 
 - `tools/validate.py`：✅ 通过。站点 8 个（爬虫 8 / 采集 0）｜直播 2 路｜解析 0 条｜`quickSearch` 6 个。
-- 根 JAR：✅ 1,092,019 字节，MD5 匹配，3/3 类名命中。
-- meitu JAR：✅ 1,414,239 字节，MD5 匹配，5/5 类名命中。
-- 少儿教育 ext JSON：之前实测 HTTP 200、14 类儿童目录；源地址未变。
+- 根 JAR：✅ 1,092,019 字节，MD5 匹配，2/2 类名命中。
+- meitu JAR：✅ 1,414,239 字节，MD5 匹配，6/6 类名命中（含 BiliGuard）。
+- 少儿教育 ext JSON：✅ `nos.netease.com/ysf/89370c8d….txt` HTTP 200、3714 字节；15 个频道：登陆配置 + 14 个儿童分类。
 - 直播 2 路：之前实测 HTTP 200、`#EXTM3U`；源地址未变。
 - 说明：本次 `tools/probe.py` 对 `csp_` 源只能验证 JAR 和类名；实际打开速度请以电视为准。
 
