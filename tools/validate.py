@@ -152,9 +152,9 @@ def check(path: Path) -> int:
         warns.append(f"quickSearch 开了 {quick} 个，搜索时并发请求多、容易变慢；"
                      "可以把不常用的改成 0（仍可被完整搜索）")
 
-    csp = sum(1 for s in sites if isinstance(s, dict) and str(s.get("api", "")).startswith("csp_"))
+    crawler = sum(1 for s in sites if isinstance(s, dict) and s.get("type") == 3)
     print(f"配置：{path}")
-    print(f"站点 {len(sites)} 个（爬虫 {csp} / 采集 {len(sites) - csp}） | "
+    print(f"站点 {len(sites)} 个（爬虫 {crawler} / 采集 {len(sites) - crawler}） | "
           f"直播 {len(cfg.get('lives', []))} 路 | 解析 {len(cfg.get('parses', []))} 条 | "
           f"flags {len(flags)} 个 | quickSearch {quick} 个")
 
