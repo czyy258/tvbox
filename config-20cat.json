@@ -1,5 +1,5 @@
 {
-  "warningText": "OK影视自用 · 8 源 · 不卡秒播 · 更新 2026-12-21",
+  "warningText": "OK影视自用 · 9 源 · 不卡秒播 · 更新 2026-12-21",
   "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
   "sites": [
     {
@@ -79,20 +79,27 @@
       "changeable": 0
     },
     {
-      "key": "kids_edu",
-      "name": "📚 少儿教育",
+      "key": "kids_bao",
+      "name": "👼 宝宝儿歌",
       "type": 3,
-      "api": "csp_BiliGuard",
-      "jar": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb",
-      "ext": {
-        "json": "https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt"
-      },
+      "api": "csp_ChildrenAiBaoBaoGuard",
       "style": {
         "type": "rect",
-        "ratio": 1.597
+        "ratio": 2
       },
-      "searchable": 0,
-      "quickSearch": 0,
+      "searchable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "kids_beiwa",
+      "name": "👼 贝贝儿歌",
+      "type": 3,
+      "api": "csp_ChildrenAiBeiWaGuard",
+      "style": {
+        "type": "rect",
+        "ratio": 2
+      },
+      "searchable": 1,
       "changeable": 0
     }
   ],
