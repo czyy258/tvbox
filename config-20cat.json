@@ -83,8 +83,9 @@
       "name": "📚 少儿教育",
       "type": 3,
       "api": "csp_BiliGuard",
+      "jar": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb",
       "ext": {
-        "json": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/3C3AB7A_773_ertong_20250828171550247newMediaImage.txt"
+        "json": "https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt"
       },
       "style": {
         "type": "rect",
@@ -92,7 +93,6 @@
       },
       "searchable": 0,
       "quickSearch": 0,
-      "filterable": 1,
       "changeable": 0
     }
   ],
